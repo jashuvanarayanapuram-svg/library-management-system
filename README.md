@@ -75,7 +75,7 @@ library-management-system/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/bharathsatya73-tech/library-management-system.git
+git clone https://github.com/jashuvanarayapuram-svg/library-management-system.git
 ```
 
 ### 2. Open the project folder
@@ -194,7 +194,7 @@ Tested features include:
 
 ## 👨‍💻 Author
 
-**Bharath Satya Chelluboina**
+**Narayanapuram Jashuva**
 
 B.Tech – Artificial Intelligence and Machine Learning
 
